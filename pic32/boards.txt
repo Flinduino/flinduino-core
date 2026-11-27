@@ -91,7 +91,7 @@ FlinduinoR2.build.core=pic32
 FlinduinoR2.build.variant=Flinduino_Rev2
 
 FlinduinoR2.vid.0=0x04D8
-FlinduinoR2.pid.0=0xE9E1
+FlinduinoR2.pid.0=0xE3C0
 
 FlinduinoR2.menu.I2C.a_I2C=I2C_1 - (23/24)
 FlinduinoR2.menu.I2C.a_I2C.I2C.extra_flags=-DWIRE_USES_I2C1
@@ -146,7 +146,7 @@ FlinduinoBB.build.core=pic32
 FlinduinoBB.build.variant=Flinduino_Baseboard
 
 FlinduinoBB.vid.0=0x04D8
-FlinduinoBB.pid.0=0xE9E1
+FlinduinoBB.pid.0=0xE3C0
 
 FlinduinoBB.menu.I2C.a_I2C=I2C_1 - (23/24)
 FlinduinoBB.menu.I2C.a_I2C.I2C.extra_flags=-DWIRE_USES_I2C1

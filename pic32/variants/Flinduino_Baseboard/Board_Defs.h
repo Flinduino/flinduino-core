@@ -40,6 +40,7 @@
 /*							: changed definitions for LED1 and LED3	    */
 /*                         	: added AREF definition			            */
 /*  16/11/2026 (Leah Wood): Added definitions for LEDs ON/OFF           */
+/*  25/11/2026 (Leah Wood): Updated PID for Rev 2                       */
 /*                                                                      */
 /************************************************************************/
 //* This library is free software; you can redistribute it and/or
@@ -74,7 +75,7 @@
 #define _USB
 
 #define _USB_VID_			0x04D8	// Microchip VID
-#define _USB_PID_			0xE9E1	// Flinduino PID
+#define _USB_PID_			0xE3C0	// Flinduino Rev 2 PID
 
 	
 
