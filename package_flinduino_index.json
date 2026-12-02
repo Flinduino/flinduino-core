@@ -6,6 +6,51 @@
       "websiteURL": "https://flindersuni.atlassian.net/wiki/spaces/FLINDUINO/",
 	"email": "flinduino_git@outlook.com",
       "platforms": [
+        {
+          "name": "Flinduino",
+          "architecture": "pic32",
+          "version": "2.3.0",
+          "category": "pic32",
+          "url": "https://github.com/Flinduino/flinduino-core/releases/download/v2.3.0/flinduino-core-master-v2.3.0.zip",
+          "archiveFileName": "flinduino-core-master-v2.3.0.zip",
+          "checksum": "SHA-256:f9bc6e16e9fb306d7c7c4bbbeb6d65237e4bf5317861dac0c6b6a09a023d6a91",
+          "size": "7419018",
+          "help": {
+            "online": "https://flindersuni.atlassian.net/wiki/spaces/FLINDUINO/"
+          },
+          "boards": [
+            {"name": "Flinders Flinduino"},
+			      {"name": "Flinders Flinduino Baseboard"},
+            {"name": "Flinders Flinduino Rev 2"}
+          ],
+          "toolsDependencies": [
+            {
+              "packager": "Flinders",
+              "version": "1.43-pic32gcc",
+              "name": "pic32-tools"
+            }, 
+            {
+              "packager": "Flinders",
+              "version": "v2.1.46",
+              "name": "pic32prog"
+            },
+            {
+              "packager": "Flinders",
+              "version": "v2",
+              "name": "flinduino-rev2-bootloader"
+            },
+	          {
+              "packager": "Flinders",
+              "version": "v2",
+              "name": "flinduino-bootloader"
+            },
+            {
+              "packager": "Flinders",
+              "version": "v2",
+              "name": "flinduino-drivers-windows"
+            }
+          ]
+        },
 		{
           "name": "Flinduino",
           "architecture": "pic32",
@@ -168,7 +213,89 @@
             }
           ]
         },
-	{
+        {
+          "name": "flinduino-rev2-bootloader",
+          "version": "v2",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/Flinduino/flinduino-bootloader/releases/download/v2/Flinduino-Rev2-bootloader.zip",
+              "archiveFileName": "Flinduino-Rev2-bootloader.zip",
+              "size": "6574",
+              "checksum": "SHA-256:b0cc71627550f2852fcec01da0d643bee3bae4504e820e92ee6fcbea78bb3ac8"
+            },
+	          {
+              "host": "i386-apple-darwin11",
+              "url": "https://github.com/Flinduino/flinduino-bootloader/releases/download/v2/Flinduino-Rev2-bootloader.zip",
+              "archiveFileName": "Flinduino-Rev2-bootloader.zip",
+              "size": "6574",
+              "checksum": "SHA-256:b0cc71627550f2852fcec01da0d643bee3bae4504e820e92ee6fcbea78bb3ac8"
+            }, 
+            {
+              "host": "x86_64-linux-gnu",
+              "url": "https://github.com/Flinduino/flinduino-bootloader/releases/download/v2/Flinduino-Rev2-bootloader.zip",
+              "archiveFileName": "Flinduino-Rev2-bootloader.zip",
+              "size": "6574",
+              "checksum": "SHA-256:b0cc71627550f2852fcec01da0d643bee3bae4504e820e92ee6fcbea78bb3ac8"
+            }, 
+            {
+              "host": "i686-pc-linux-gnu", 
+              "url": "https://github.com/Flinduino/flinduino-bootloader/releases/download/v2/Flinduino-Rev2-bootloader.zip",
+              "archiveFileName": "Flinduino-Rev2-bootloader.zip",
+              "size": "6574",
+              "checksum": "SHA-256:b0cc71627550f2852fcec01da0d643bee3bae4504e820e92ee6fcbea78bb3ac8"
+            }, 
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/Flinduino/flinduino-bootloader/releases/download/v2/Flinduino-Rev2-bootloader.zip",
+              "archiveFileName": "Flinduino-Rev2-bootloader.zip",
+              "size": "6574",
+              "checksum": "SHA-256:b0cc71627550f2852fcec01da0d643bee3bae4504e820e92ee6fcbea78bb3ac8"
+            }
+          ]
+        },
+        {
+          "name": "flinduino-bootloader",
+          "version": "v2",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/Flinduino/flinduino-bootloader/releases/download/v2/Flinduino-Rev1-bootloader.zip",
+              "archiveFileName": "Flinduino-Rev1-bootloader.zip",
+              "size": "6521",
+              "checksum": "SHA-256:7051bc554e4e0971f5ce294f11027a6d262979568c9d8205eede3bf29f59750c"
+            },
+	          {
+              "host": "i386-apple-darwin11",
+              "url": "https://github.com/Flinduino/flinduino-bootloader/releases/download/v2/Flinduino-Rev1-bootloader.zip",
+              "archiveFileName": "Flinduino-Rev1-bootloader.zip",
+              "size": "6521",
+              "checksum": "SHA-256:7051bc554e4e0971f5ce294f11027a6d262979568c9d8205eede3bf29f59750c"
+            }, 
+            {
+              "host": "x86_64-linux-gnu",
+              "url": "https://github.com/Flinduino/flinduino-bootloader/releases/download/v2/Flinduino-Rev1-bootloader.zip",
+              "archiveFileName": "Flinduino-Rev1-bootloader.zip",
+              "size": "6521",
+              "checksum": "SHA-256:7051bc554e4e0971f5ce294f11027a6d262979568c9d8205eede3bf29f59750c"
+            }, 
+            {
+              "host": "i686-pc-linux-gnu", 
+              "url": "https://github.com/Flinduino/flinduino-bootloader/releases/download/v2/Flinduino-Rev1-bootloader.zip",
+              "archiveFileName": "Flinduino-Rev1-bootloader.zip",
+              "size": "6521",
+              "checksum": "SHA-256:7051bc554e4e0971f5ce294f11027a6d262979568c9d8205eede3bf29f59750c"
+            }, 
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/Flinduino/flinduino-bootloader/releases/download/v2/Flinduino-Rev1-bootloader.zip",
+              "archiveFileName": "Flinduino-Rev1-bootloader.zip",
+              "size": "6521",
+              "checksum": "SHA-256:7051bc554e4e0971f5ce294f11027a6d262979568c9d8205eede3bf29f59750c"
+            }
+          ]
+        },
+	      {
           "name": "flinduino-bootloader",
           "version": "v1",
           "systems": [
@@ -179,7 +306,7 @@
               "size": "6501",
               "checksum": "SHA-256:9e0212586d97bfa5403c4a640fe818b2d9bb9f082b0ba44109098620c647c030"
             },
-	    {
+	          {
               "host": "i386-apple-darwin11",
               "url": "https://github.com/Flinduino/flinduino-bootloader/releases/download/v1/Flinduino-bootloader-v1.zip",
               "archiveFileName": "Flinduino-bootloader-v1.zip",
@@ -206,6 +333,47 @@
               "archiveFileName": "Flinduino-bootloader-v1.zip",
               "size": "6501",
               "checksum": "SHA-256:9e0212586d97bfa5403c4a640fe818b2d9bb9f082b0ba44109098620c647c030"
+            }
+          ]
+        },
+        {
+          "name": "flinduino-drivers-windows",
+          "version": "v2",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/Flinduino/flinduino-driver/releases/download/v2/flinduino_driver_installer_v2.zip",
+              "archiveFileName": "flinduino_driver_installer_v2.zip",
+              "size": "734037",
+              "checksum": "SHA-256:9743eabb49e029aaf8b2684af1e2a4c17a910587a6a079983a8e78090922c1c1"
+            },
+            {
+              "host": "i386-apple-darwin11",
+              "url": "https://github.com/Flinduino/flinduino-driver/releases/download/v2/flinduino_driver_installer_v2_otherOS.zip",
+              "archiveFileName": "flinduino_driver_installer_v2_otherOS.zip",
+              "size": "392",
+              "checksum": "SHA-256:1b5d11bc95df9176d71ad4584f682d04eb08c8385ed0576a13abd5373cbd7c3d"
+            }, 
+            {
+              "host": "x86_64-linux-gnu",
+              "url": "https://github.com/Flinduino/flinduino-driver/releases/download/v2/flinduino_driver_installer_v2_otherOS.zip",
+              "archiveFileName": "flinduino_driver_installer_v2_otherOS.zip",
+              "size": "392",
+              "checksum": "SHA-256:1b5d11bc95df9176d71ad4584f682d04eb08c8385ed0576a13abd5373cbd7c3d"
+            }, 
+            {
+              "host": "i686-pc-linux-gnu", 
+              "url": "https://github.com/Flinduino/flinduino-driver/releases/download/v2/flinduino_driver_installer_v2_otherOS.zip",
+              "archiveFileName": "flinduino_driver_installer_v2_otherOS.zip",
+              "size": "392",
+              "checksum": "SHA-256:1b5d11bc95df9176d71ad4584f682d04eb08c8385ed0576a13abd5373cbd7c3d"
+            }, 
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/Flinduino/flinduino-driver/releases/download/v2/flinduino_driver_installer_v2_otherOS.zip",
+              "archiveFileName": "flinduino_driver_installer_v2_otherOS.zip",
+              "size": "392",
+              "checksum": "SHA-256:1b5d11bc95df9176d71ad4584f682d04eb08c8385ed0576a13abd5373cbd7c3d"
             }
           ]
         },
